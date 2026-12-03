@@ -1,6 +1,6 @@
 # Apidly
 
-**Apidly is an AI developer platform for building, deploying and serving AI.** Launch GPU servers, run serverless inference endpoints, host LLMs, fine-tune, generate images and video, and use notebooks and rendering, billed per second with no subscription. The platform runs on GPU capacity from independent, verified infrastructure partners across multiple regions.
+**Apidly is an AI developer platform for building, deploying and serving AI.** Launch GPU servers, run serverless inference endpoints, host LLMs, fine-tune, generate images and video, and use notebooks and rendering, billed per second with no subscription.
 
 Built and operated by APIDLY LTD (England and Wales, company no. 17042735). Early-stage and bootstrapped; the product is live at **[apidly.com](https://apidly.com)**.
 
