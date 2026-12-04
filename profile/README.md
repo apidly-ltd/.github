@@ -1,3 +1,5 @@
+![Apidly: build, deploy and serve AI](./apidly-org-banner.png)
+
 # Apidly
 
 **Apidly is an AI developer platform for building, deploying and serving AI.** Launch GPU servers, run serverless inference endpoints, host LLMs, fine-tune, generate images and video, and use notebooks and rendering, billed per second with no subscription.
