@@ -6,6 +6,8 @@
 
 Built and operated by APIDLY LTD (England and Wales, company no. 17042735). Early-stage; the product is live at **[apidly.com](https://apidly.com)**.
 
+![An apidly CLI session: init, plans, deploy and ssh](./cli-session.svg)
+
 ![The Apidly command-line tool: apidly --help and apidly plans --help](./apidly-cli-terminal.png)
 
 ## What the platform includes
