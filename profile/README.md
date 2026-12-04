@@ -4,6 +4,8 @@
 
 Built and operated by APIDLY LTD (England and Wales, company no. 17042735). Early-stage; the product is live at **[apidly.com](https://apidly.com)**.
 
+![The Apidly command-line tool: apidly --help and apidly plans --help](./apidly-cli-terminal.png)
+
 ## What the platform includes
 
 Provisioning and orchestration, scheduling and auto-stop, per-second metering and billing, a serverless autoscaler and endpoint proxy, ready-made templates, a web console and a REST API. The open-source tools on this page are the official ways to drive it from code.
