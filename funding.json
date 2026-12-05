@@ -1,0 +1,170 @@
+{
+  "$schema": "https://fundingjson.org/schema/v1.1.0.json",
+  "version": "v1.1.0",
+  "entity": {
+    "type": "organisation",
+    "role": "owner",
+    "name": "APIDLY LTD",
+    "email": "hello@apidly.com",
+    "description": "APIDLY LTD is a company registered in England and Wales (no. 17042735) that builds and operates Apidly, an AI developer platform for building, deploying and serving AI. It publishes the command-line tool, SDKs, Terraform provider and MCP server that drive the platform as open source under Apache-2.0.",
+    "webpageUrl": {
+      "url": "https://apidly.com"
+    }
+  },
+  "projects": [
+    {
+      "guid": "apidly-cli",
+      "name": "apidly-cli",
+      "description": "Command-line tool to deploy and manage GPU servers, serverless endpoints, storage and billing on the Apidly platform.",
+      "webpageUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-cli"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-cli"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "cli",
+        "gpu",
+        "ai",
+        "devops"
+      ]
+    },
+    {
+      "guid": "apidly-js",
+      "name": "apidly-js",
+      "description": "Dependency-free JavaScript and TypeScript SDK for the Apidly API.",
+      "webpageUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-js"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-js"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "sdk",
+        "javascript",
+        "typescript",
+        "ai"
+      ]
+    },
+    {
+      "guid": "apidly-python",
+      "name": "apidly-python",
+      "description": "Python SDK for the Apidly API, standard library only, sync and asyncio.",
+      "webpageUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-python"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-python"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "sdk",
+        "python",
+        "ai"
+      ]
+    },
+    {
+      "guid": "apidly-mcp",
+      "name": "apidly-mcp",
+      "description": "Model Context Protocol server for Apidly, read-only by default, with confirmation and price caps before anything that costs money.",
+      "webpageUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-mcp"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/apidly-ltd/apidly-mcp"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "mcp",
+        "ai-agents",
+        "security",
+        "ai"
+      ]
+    },
+    {
+      "guid": "terraform-provider-apidly",
+      "name": "terraform-provider-apidly",
+      "description": "Terraform and OpenTofu provider for Apidly infrastructure.",
+      "webpageUrl": {
+        "url": "https://github.com/apidly-ltd/terraform-provider-apidly"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/apidly-ltd/terraform-provider-apidly"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "terraform",
+        "opentofu",
+        "infrastructure",
+        "gpu"
+      ]
+    },
+    {
+      "guid": "gpu-budget-desk",
+      "name": "gpu-budget-desk",
+      "description": "Reference agent setup for GPU spending that stays inside limits the agent cannot talk its way around.",
+      "webpageUrl": {
+        "url": "https://github.com/apidly-ltd/gpu-budget-desk"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/apidly-ltd/gpu-budget-desk"
+      },
+      "licenses": [
+        "spdx:Apache-2.0"
+      ],
+      "tags": [
+        "ai-agents",
+        "budgeting",
+        "gpu",
+        "security"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "company-contact",
+        "type": "other",
+        "description": "Payment details (UK bank transfer or invoice) are sent by APIDLY LTD on request to hello@apidly.com."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "any-amount",
+        "status": "active",
+        "name": "Support the open-source tools",
+        "description": "Any amount, one-time, towards maintenance of the Apidly command-line tool, SDKs, Terraform provider and MCP server.",
+        "amount": 0,
+        "currency": "GBP",
+        "frequency": "one-time",
+        "channels": [
+          "company-contact"
+        ]
+      },
+      {
+        "guid": "maintenance-security",
+        "status": "active",
+        "name": "Maintenance and security programme",
+        "description": "One year of maintenance, security hardening and signed, reproducible releases across the six open-source repositories.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "company-contact"
+        ]
+      }
+    ]
+  }
+}
