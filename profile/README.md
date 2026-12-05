@@ -23,8 +23,11 @@ Provisioning and orchestration, scheduling and auto-stop, per-second metering an
 | [apidly-python](https://github.com/apidly-ltd/apidly-python) | Python SDK (standard library only), sync and asyncio |
 | [apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Model Context Protocol server, read-only by default, with price caps for writes |
 | [terraform-provider-apidly](https://github.com/apidly-ltd/terraform-provider-apidly) | Terraform and OpenTofu provider |
+| [apidly-examples](https://github.com/apidly-ltd/apidly-examples) | 12 runnable examples |
+| [setup-apidly](https://github.com/apidly-ltd/setup-apidly) | GitHub Action: `uses: apidly-ltd/setup-apidly@v1` |
+| [gpu-budget-desk](https://github.com/apidly-ltd/gpu-budget-desk) | Open agentic website, live at [apidly-ltd.github.io/gpu-budget-desk](https://apidly-ltd.github.io/gpu-budget-desk/) |
 
-All are Apache-2.0 licensed. Until the package registries (npm, PyPI, Terraform Registry) carry first releases, each README has a checksummed download from apidly.com.
+All are Apache-2.0 licensed. Each README has a checksummed download from apidly.com, and releases are on GitHub. Every code repository runs CodeQL and OpenSSF Scorecard; the MCP server is listed in the official MCP Registry (io.github.apidly-ltd/apidly-mcp).
 
 ## Links
 
