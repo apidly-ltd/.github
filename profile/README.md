@@ -23,7 +23,7 @@ Provisioning and orchestration, scheduling and auto-stop, per-second metering an
 | [apidly-python](https://github.com/apidly-ltd/apidly-python) | Python SDK (standard library only), sync and asyncio |
 | [apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Model Context Protocol server, read-only by default, with price caps for writes |
 | [terraform-provider-apidly](https://github.com/apidly-ltd/terraform-provider-apidly) | Terraform and OpenTofu provider |
-| [apidly-examples](https://github.com/apidly-ltd/apidly-examples) | 12 runnable examples |
+| [apidly-examples](https://github.com/apidly-ltd/apidly-examples) | 16 runnable examples |
 | [setup-apidly](https://github.com/apidly-ltd/setup-apidly) | GitHub Action: `uses: apidly-ltd/setup-apidly@v1` |
 | [gpu-budget-desk](https://github.com/apidly-ltd/gpu-budget-desk) | Open agentic website, live at [apidly-ltd.github.io/gpu-budget-desk](https://apidly-ltd.github.io/gpu-budget-desk/) |
 
