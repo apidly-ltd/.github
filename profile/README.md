@@ -25,9 +25,13 @@ Provisioning and orchestration, scheduling and auto-stop, per-second metering an
 | [terraform-provider-apidly](https://github.com/apidly-ltd/terraform-provider-apidly) | Terraform and OpenTofu provider |
 | [apidly-examples](https://github.com/apidly-ltd/apidly-examples) | 16 runnable examples |
 | [setup-apidly](https://github.com/apidly-ltd/setup-apidly) | GitHub Action: `uses: apidly-ltd/setup-apidly@v1` |
+| [apidly-integrations](https://github.com/apidly-ltd/apidly-integrations) | LangChain, LlamaIndex, CrewAI and Vercel AI SDK integrations for Apidly endpoints and GPU servers with spend caps |
+| [n8n-nodes-apidly](https://github.com/apidly-ltd/n8n-nodes-apidly) | n8n community node: price and launch GPU servers with a spend cap and a maximum runtime, and call endpoints (MIT) |
+| [apidly-voice-agent](https://github.com/apidly-ltd/apidly-voice-agent) | Phone voice agent on Twilio ConversationRelay, with an open-weight model on your own Apidly endpoint and a per-call spend guard |
+| [apidly-gpu-benchmarks](https://github.com/apidly-ltd/apidly-gpu-benchmarks) | GPU benchmark dataset (November 2026) with a validation script; data CC BY 4.0 |
 | [gpu-budget-desk](https://github.com/apidly-ltd/gpu-budget-desk) | Open agentic website, live at [apidly-ltd.github.io/gpu-budget-desk](https://apidly-ltd.github.io/gpu-budget-desk/) |
 
-All are Apache-2.0 licensed. Each README has a checksummed download from apidly.com, and releases are on GitHub. Every code repository runs CodeQL and OpenSSF Scorecard; the MCP server is listed in the official MCP Registry (io.github.apidly-ltd/apidly-mcp).
+Code is Apache-2.0 licensed, except n8n-nodes-apidly (MIT) and the benchmark data (CC BY 4.0). Each README has a checksummed download from apidly.com, and releases are on GitHub. Every code repository runs CodeQL and OpenSSF Scorecard; the MCP server is listed in the official MCP Registry (io.github.apidly-ltd/apidly-mcp).
 
 ## Links
 
