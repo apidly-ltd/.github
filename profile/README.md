@@ -23,7 +23,7 @@ Provisioning and orchestration, scheduling and auto-stop, per-second metering an
 | [apidly-python](https://github.com/apidly-ltd/apidly-python) | Python SDK (standard library only), sync and asyncio |
 | [apidly-mcp](https://github.com/apidly-ltd/apidly-mcp) | Model Context Protocol server, read-only by default, with price caps for writes |
 | [terraform-provider-apidly](https://github.com/apidly-ltd/terraform-provider-apidly) | Terraform and OpenTofu provider |
-| [apidly-examples](https://github.com/apidly-ltd/apidly-examples) | 16 runnable examples |
+| [apidly-examples](https://github.com/apidly-ltd/apidly-examples) | 20 runnable examples |
 | [setup-apidly](https://github.com/apidly-ltd/setup-apidly) | GitHub Action: `uses: apidly-ltd/setup-apidly@v1` |
 | [apidly-integrations](https://github.com/apidly-ltd/apidly-integrations) | LangChain, LlamaIndex, CrewAI and Vercel AI SDK integrations for Apidly endpoints and GPU servers with spend caps |
 | [n8n-nodes-apidly](https://github.com/apidly-ltd/n8n-nodes-apidly) | n8n community node: price and launch GPU servers with a spend cap and a maximum runtime, and call endpoints (MIT) |
